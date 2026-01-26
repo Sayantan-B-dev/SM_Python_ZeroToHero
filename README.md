@@ -1,7 +1,7 @@
 
 # COMPLETE PYTHON BOOTCAMP – STRUCTURED COURSE CONTENT
 
-This repository contains a full, section-wise Python course curriculum.
+This repository contains a full, section-wise Python [course curriculum](https://www.udemy.com/course/complete-python-bootcamp/?couponCode=MT260126G2B).
 All folder names and file names are preserved exactly as-is.
 Each section represents a logical learning phase, progressing from basics
 to advanced topics, projects, and bonus material.
